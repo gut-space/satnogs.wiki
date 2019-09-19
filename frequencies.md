@@ -6,3 +6,14 @@ This page serves as a scratchpad for notes about frequencies.
 ## UHF
 
 - highest seen is [ORSTED](https://db.satnogs.org/satellite/25635/): 2114, 2215MHz.
+
+## Higher
+
+- [PHASE 3D (AO-40)](https://db.satnogs.org/satellite/26609/) - 10,4GHz, 24GHz
+
+## Objects of special interest
+
+- ISS
+- [BRITE-PL LEM](https://db.satnogs.org/satellite/39431/), no known transmitters yet
+- [KRAKSAT](https://db.satnogs.org/satellite/44427/) 435MHz
+- [Światowid](https://db.satnogs.org/satellite/44426/) 145MHz
