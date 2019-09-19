@@ -5,6 +5,7 @@ This page serves as a scratchpad for notes about frequencies.
 
 ## UHF
 
+- most operate on 435 or 437MHz
 - highest seen is [ORSTED](https://db.satnogs.org/satellite/25635/): 2114, 2215MHz.
 
 ## Higher
