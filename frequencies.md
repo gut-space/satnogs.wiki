@@ -16,5 +16,5 @@ This page serves as a scratchpad for notes about frequencies.
 
 - [ISS](https://db.satnogs.org/satellite/25544/)
 - [BRITE-PL LEM](https://db.satnogs.org/satellite/39431/), no known transmitters yet
-- [KRAKSAT](https://db.satnogs.org/satellite/44427/) 435MHz
+- [KRAKSAT](https://db.satnogs.org/satellite/44427/) 435MHz [Broken]
 - [Światowid](https://db.satnogs.org/satellite/44426/) 145MHz
