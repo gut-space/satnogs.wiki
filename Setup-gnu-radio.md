@@ -13,9 +13,9 @@ Required packages:
 
 I have up-to-date Linux and RTL 2838 and I don't need to replace any drivers, all works out of the box.
 
-I attach simply file with FM radio diagram.
+# Diagrams
 
-[my-first-sdr.grc](/uploads/6ac6fdf378c6f7aca90d4f415bfa3616/my-first-sdr.grc)
+[my-first-sdr.grc](/uploads/6ac6fdf378c6f7aca90d4f415bfa3616/my-first-sdr.grc) - simply FM radio using SDR
 
 # Utils
 
