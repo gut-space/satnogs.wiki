@@ -16,3 +16,7 @@ I have up-to-date Linux and RTL 2838 and I don't need to replace any drivers, al
 I attach simply file with FM radio diagram.
 
 [my-first-sdr.grc](/uploads/6ac6fdf378c6f7aca90d4f415bfa3616/my-first-sdr.grc)
+
+# Utils
+
+* rtl_test - low-level simply tool from rtl-sdr to test the sdr. If program displays "Supported gain values" then SDR is probably configured correctly.
