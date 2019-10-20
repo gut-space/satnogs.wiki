@@ -10,6 +10,9 @@ See [the board](https://gitlab.klub.com.pl:30000/astro/satnog-gdn/boards).
 
 ## Project documents
 
+* [project plan](https://docs.google.com/document/d/1d1t7ziCoHzpSU1ZEa8drQHoW7TPT9zVbLdB8ti2Gqvc/edit)
+* [project report](https://docs.google.com/document/d/1WdtcigBXfKMD1d8EnwZkr6YLWcfqech-6PcVq1b62KE/edit#)
+
 ## Useful newbie links:
 1. https://satnogs.org/
 1. http://perunrockets.net/posluchajmy-satelitow.html - PERUN rockets built a ground station
