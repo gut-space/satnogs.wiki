@@ -6,7 +6,9 @@
 
 ## Project progress
 
-See [the board](https://gitlab.klub.com.pl:30000/astro/satnog-gdn/boards)
+See [the board](https://gitlab.klub.com.pl:30000/astro/satnog-gdn/boards).
+
+## Project documents
 
 ## Useful newbie links:
 1. https://satnogs.org/
