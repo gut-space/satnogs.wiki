@@ -17,6 +17,7 @@ See [the board](https://gitlab.klub.com.pl:30000/astro/satnog-gdn/boards).
 ## Useful newbie links:
 1. https://satnogs.org/
 1. http://perunrockets.net/posluchajmy-satelitow.html - PERUN rockets built a ground station
-1.  https://majsterkowo.pl/pobieranie-zdjec-ziemi-z-satelity-za-pomoca-anteny-diy-i-tunera-tv/
-1.  https://community.libre.space/t/noob-q-on-antennas/4436
-- https://www.youtube.com/watch?v=cygDXeZaiOM&t=10s - Balint Seeber is an SDR uber-geek. Here's his overview of Ettus Research hardware. It's a bit pricey (~4k PLN), but super powerful.
+1. https://majsterkowo.pl/pobieranie-zdjec-ziemi-z-satelity-za-pomoca-anteny-diy-i-tunera-tv/
+1. https://community.libre.space/t/noob-q-on-antennas/4436
+1. https://www.youtube.com/watch?v=cygDXeZaiOM&t=10s - Balint Seeber is an SDR uber-geek. Here's his overview of Ettus Research hardware. It's a bit pricey (~4k PLN), but super powerful.
+1. https://www.rtl-sdr.com/rtl-sdr-tutorial-receiving-noaa-weather-satellite-images/ - nice info about different antenna types (turnstile, QFH)
