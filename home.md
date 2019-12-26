@@ -26,3 +26,4 @@ See [the board](https://gitlab.klub.com.pl:30000/astro/satnog-gdn/boards).
 1. https://www.youtube.com/watch?v=cygDXeZaiOM&t=10s - Balint Seeber is an SDR uber-geek. Here's his overview of Ettus Research hardware. It's a bit pricey (~4k PLN), but super powerful.
 1. https://www.rtl-sdr.com/rtl-sdr-tutorial-receiving-noaa-weather-satellite-images/ - nice info about different antenna types (turnstile, QFH)
 1. https://www.researchgate.net/publication/328535813_Image_Data_Acquisition_for_NOAA_18_and_NOAA_19_Weather_Satellites_Using_QFH_Antenna_and_RTL-SDR
+1. https://github.com/antonjan/noaa_weather
