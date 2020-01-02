@@ -10,3 +10,13 @@ Here are the major points.
 ```
 $ bash captures/upload.sh
 ```
+
+
+NOTE:
+If you can't resolve satnogs.klub.com.pl (it takes couple hours before the DNS info propagates), you can add this line:
+
+```
+51.38.133.223 satnogs.klub.com.pl
+```
+
+to your /etc/hosts (Linux, mac) or c:\windows\hosts (windows) file.
