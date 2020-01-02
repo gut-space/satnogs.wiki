@@ -8,6 +8,9 @@
 - [TKiS presentation](https://docs.google.com/presentation/d/1E__h8KXdvU-dbHswfTN-VwVWYCT39jSvXsfh5ONxjvg/edit#slide=id.g596d68c2a9_0_30) - this is our early presentation. We hope to improve it over time as more information becomes available.
 - [GNU Radio configuration](Setup-gnu-radio) - manual for configure GNU radio to use SDR
 - Temporary antenna: [V dipole setup](https://www.rtl-sdr.com/simple-noaameteor-weather-satellite-antenna-137-mhz-v-dipole/)
+- Ultimate antenna: [WiMo TA-1](https://www.wimo.com/en/ta-1)
+- Automation
+- [web front-end](webui)
 
 ## Project progress
 
