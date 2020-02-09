@@ -10,9 +10,13 @@ This page describes the design of a new planned web interface/content server aim
 
 ## Requirements
 
+The MUST, SHOULD, MAY etc. keywords are used as specified in [RFC2119](https://tools.ietf.org/html/rfc2119).
+
 - [ ] The ground station must be able to upload data automatically.
 - [ ] Each ground station must have a profile with basic info (name, owner, operator, coords, hardware description, maybe photo)
-- [ ] The ground station profile SHOULD be editable by its owner/operator. 
+- [ ] The ground station profile SHOULD be editable by its owner/operator.
+- [ ] The ground station profile SHOULD allow managing configurations.
+- [ ] A recorded observation MUST retain configuration details, so future configuration editions will not change past observations.
 - [ ] A list of ground stations MUST be shown.
 - [ ] A ground station profile MUST be shown in read-only mode (without and registration).
 - [ ] The list of observations MUST be shown.
@@ -27,6 +31,10 @@ The framework to be used is Flask. <describe how we want to use flask>
 The underlying database is PostgreSQL. The schema will be evolving over time (that's inevitable). There must be a mechanism to update it seamlessly. Fortunately, that's easy to do. We need a table with schema version. Each schema change is kept in a separate file. Each file starts with checking if the version is equal to n-1 and skips doing anything if it isn't. Each file upgrades the schema and the existing data in the DB. This way we can do continuous deployment.
 
 There has to be a mechanism to automatically deploy updated version. Currently we control all pieces, but in the near future there will be at least one ground station that we'll not have direct access to. The software on it should upgrade itself automatically.
+
+The code should have unit-tests.
+
+The content repository should be organized in a way that allows more than one artifact per observation.
 
 ## Tasks
 
