@@ -16,13 +16,15 @@ The MUST, SHOULD, MAY etc. keywords are used as specified in [RFC2119](https://t
 - [ ] Each ground station must have a profile with basic info (name, owner, operator, coords, hardware description, maybe photo)
 - [ ] The ground station profile SHOULD be editable by its owner/operator.
 - [ ] The ground station profile SHOULD allow managing configurations.
-- [ ] A recorded observation MUST retain configuration details, so future configuration editions will not change past observations.
+- [ ] Edited configuration MUST NOT affect earlier observations.
 - [ ] A list of ground stations MUST be shown.
 - [ ] A ground station profile MUST be shown in read-only mode (without and registration).
 - [ ] The list of observations MUST be shown.
 - [ ] The list of observations SHOULD be sortable.
 - [ ] The list of observations SHOULD be paginated.
-- [ ] The server MUST be able to store observation artifacts (decoded image for now, but in the future also waterfall, radar plot, recorded audio and possibly more).
+- [ ] The list of observations MAY be filtered.
+- [ ] The server MUST be able to store observation artifacts
+- [ ] The server MUST be able to store more than one artifact per observation (decoded image for now, but in the future also waterfall, radar plot, recorded audio and possibly more).
 
 ## Design
 
