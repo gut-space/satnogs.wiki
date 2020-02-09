@@ -10,7 +10,8 @@
 - Temporary antenna: [V dipole setup](https://www.rtl-sdr.com/simple-noaameteor-weather-satellite-antenna-137-mhz-v-dipole/)
 - Ultimate antenna: [WiMo TA-1](https://www.wimo.com/en/ta-1)
 - Automation
-- [web front-end](webui)
+- [old page](webui)
+- [content server design](server-design) - the early website that we hacked in hurry is no longer adequate. We want to design a better one that could evolve over time to address current and future needs.
 
 ## Project progress
 
