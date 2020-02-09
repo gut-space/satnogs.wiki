@@ -38,6 +38,8 @@ The code should have unit-tests.
 
 The content repository should be organized in a way that allows more than one artifact per observation.
 
+Access control. We need to have some form of user/ground station authentication.
+
 ## Tasks
 
 - [ ] Database schema (+ viable way to update it)
