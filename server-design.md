@@ -2,13 +2,32 @@
 
 This page describes the design of a new planned web interface/content server aiming to store and display recorded observations.
 
-# Design assumptions
+## Design assumptions
 
 - more than one ground station (we want the project to grow)
 - visually attractive (we want to get and retain more users)
 - Flask (most of our scripts are in python, we want to be able to integrate them easily)
 
-# Tasks
+## Requirements
+
+- [ ] The ground station must be able to upload data automatically.
+- [ ] Each ground station must have a profile with basic info (name, owner, operator, coords, hardware description, maybe photo)
+- [ ] The ground station profile SHOULD be editable by its owner/operator. 
+- [ ] A list of ground stations MUST be shown.
+- [ ] A ground station profile MUST be shown in read-only mode (without and registration).
+- [ ] The list of observations MUST be shown.
+- [ ] The list of observations SHOULD be sortable.
+- [ ] The list of observations SHOULD be paginated.
+
+## Design
+
+The framework to be used is Flask. <describe how we want to use flask>
+
+The underlying database is PostgreSQL. The schema will be evolving over time (that's inevitable). There must be a mechanism to update it seamlessly. Fortunately, that's easy to do. We need a table with schema version. Each schema change is kept in a separate file. Each file starts with checking if the version is equal to n-1 and skips doing anything if it isn't. Each file upgrades the schema and the existing data in the DB. This way we can do continuous deployment.
+
+There has to be a mechanism to automatically deploy updated version. Currently we control all pieces, but in the near future there will be at least one ground station that we'll not have direct access to. The software on it should upgrade itself automatically.
+
+## Tasks
 
 - [ ] Database schema (+ viable way to update it)
 - [ ] Deployment model (how to deploy new versions)
