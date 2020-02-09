@@ -18,6 +18,7 @@ This page describes the design of a new planned web interface/content server aim
 - [ ] The list of observations MUST be shown.
 - [ ] The list of observations SHOULD be sortable.
 - [ ] The list of observations SHOULD be paginated.
+- [ ] The server MUST be able to store observation artifacts (decoded image for now, but in the future also waterfall, radar plot, recorded audio and possibly more).
 
 ## Design
 
